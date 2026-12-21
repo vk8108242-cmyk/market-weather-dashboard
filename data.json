@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "18 December 2026 16:31 IST",
+  "lastUpdated": "21 December 2026 19:59 IST",
   "dataAsOf": "18 December 2026",
   "score": 8.4,
   "status": "Favourable",
@@ -464,7 +464,7 @@
       "score": 8.4,
       "status": "Favourable",
       "nifty": 25728.55078125,
-      "vix": 13.392499923706055
+      "vix": 13.390000343322754
     }
   ],
   "raw": {
@@ -474,7 +474,7 @@
     "mid_price": 18088.44921875,
     "mid_50dma": 17412.691015625,
     "mid_200dma": 17341.43875,
-    "vix": 13.392499923706055,
+    "vix": 13.390000343322754,
     "fii_5d_approx": 2900
   }
 }
