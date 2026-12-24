@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "23 December 2026 17:39 IST",
-  "dataAsOf": "23 December 2026",
-  "score": 8.4,
+  "lastUpdated": "24 December 2026 17:28 IST",
+  "dataAsOf": "24 December 2026",
+  "score": 9.0,
   "status": "Favourable",
   "interpretation": "Resilient mid-cap leadership, contained volatility and stabilising institutional flows produce a moderately constructive backdrop. Large-cap index still faces longer-term resistance below the 200-DMA; monitor the 24,500–24,700 zone closely.",
   "takeaways": [
     "Mid-cap trend remains the strongest component",
-    "India VIX at 13.07 – supportive of risk appetite",
+    "India VIX at 12.65 – supportive of risk appetite",
     "Nifty 50 still below its 200-day moving average",
     "FII 5-day flow currently constructive (approximate)",
     "Key watch levels: 24,500 support / 24,700 resistance"
@@ -17,7 +17,7 @@
       "title": "Nifty 50 Trend (50 / 200 DMA)",
       "status": "Bullish",
       "statusClass": "positive",
-      "metrics": "Price 25,526.00  ·  50-DMA 24,629.09  ·  200-DMA 24,013.23",
+      "metrics": "Price 25,280.40  ·  50-DMA 24,746.33  ·  200-DMA 24,016.73",
       "description": "Above 50-DMA. Above 200-DMA. Golden Cross structure."
     },
     {
@@ -25,15 +25,15 @@
       "title": "Nifty Midcap 50 Trend",
       "status": "Strongly Positive",
       "statusClass": "positive",
-      "metrics": "Price 17,843.80  ·  50-DMA 17,456.73  ·  200-DMA 17,351.19",
+      "metrics": "Price 17,709.15  ·  50-DMA 17,494.22  ·  200-DMA 17,362.20",
       "description": "Above both key DMAs. Golden Cross intact."
     },
     {
       "id": "vix",
       "title": "India VIX Level",
-      "status": "Neutral",
-      "statusClass": "neutral",
-      "metrics": "Close 13.07",
+      "status": "Positive",
+      "statusClass": "positive",
+      "metrics": "Close 12.65",
       "description": "Low readings support risk-taking; sustained rise above 15–16 would turn neutral/cautious."
     },
     {
@@ -46,13 +46,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-10",
-      "score": 5.8,
-      "status": "Neutral",
-      "nifty": 23477.80078125,
-      "vix": 11.795000076293945
-    },
     {
       "date": "2026-09-11",
       "score": 5.8,
@@ -465,16 +458,23 @@
       "status": "Favourable",
       "nifty": 25526.0,
       "vix": 13.072500228881836
+    },
+    {
+      "date": "2026-12-24",
+      "score": 9.0,
+      "status": "Favourable",
+      "nifty": 25280.400390625,
+      "vix": 12.654999732971191
     }
   ],
   "raw": {
-    "nifty_price": 25526.0,
-    "nifty_50dma": 24629.0908984375,
-    "nifty_200dma": 24013.22646484375,
-    "mid_price": 17843.80078125,
-    "mid_50dma": 17456.7340234375,
-    "mid_200dma": 17351.189501953126,
-    "vix": 13.072500228881836,
+    "nifty_price": 25280.400390625,
+    "nifty_50dma": 24746.3269140625,
+    "nifty_200dma": 24016.73271484375,
+    "mid_price": 17709.150390625,
+    "mid_50dma": 17494.223046875,
+    "mid_200dma": 17362.203759765624,
+    "vix": 12.654999732971191,
     "fii_5d_approx": 2900
   }
 }
