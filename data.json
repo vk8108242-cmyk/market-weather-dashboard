@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "24 December 2026 17:28 IST",
+  "lastUpdated": "25 December 2026 17:25 IST",
   "dataAsOf": "24 December 2026",
   "score": 9.0,
   "status": "Favourable",
   "interpretation": "Resilient mid-cap leadership, contained volatility and stabilising institutional flows produce a moderately constructive backdrop. Large-cap index still faces longer-term resistance below the 200-DMA; monitor the 24,500–24,700 zone closely.",
   "takeaways": [
     "Mid-cap trend remains the strongest component",
-    "India VIX at 12.65 – supportive of risk appetite",
+    "India VIX at 12.66 – supportive of risk appetite",
     "Nifty 50 still below its 200-day moving average",
     "FII 5-day flow currently constructive (approximate)",
     "Key watch levels: 24,500 support / 24,700 resistance"
@@ -33,7 +33,7 @@
       "title": "India VIX Level",
       "status": "Positive",
       "statusClass": "positive",
-      "metrics": "Close 12.65",
+      "metrics": "Close 12.66",
       "description": "Low readings support risk-taking; sustained rise above 15–16 would turn neutral/cautious."
     },
     {
@@ -464,7 +464,7 @@
       "score": 9.0,
       "status": "Favourable",
       "nifty": 25280.400390625,
-      "vix": 12.654999732971191
+      "vix": 12.65999984741211
     }
   ],
   "raw": {
@@ -474,7 +474,7 @@
     "mid_price": 17709.150390625,
     "mid_50dma": 17494.223046875,
     "mid_200dma": 17362.203759765624,
-    "vix": 12.654999732971191,
+    "vix": 12.65999984741211,
     "fii_5d_approx": 2900
   }
 }
